@@ -4,7 +4,8 @@ import os
 
 LINE = (
     "Mix 120g flour:180ml buttermilk (2:3), 1tsp baking powder, "
-    "½tsp soda, 1Tbsp sugar, salt, 1 yolk, 2Tbsp butter; rest 10min, "
+    "½tsp soda, 1Tbsp sugar, pinch salt, 1 yolk, 2Tbsp brown butter; "
+    "rest 10min, "
     "fold in whipped white, fry medium-low, flip when bubbles pop."
 )
 
