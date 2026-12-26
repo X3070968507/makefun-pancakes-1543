@@ -10,7 +10,18 @@ LINE = (
 )
 
 
+def validate(line: str) -> None:
+    """Guard the bounty gate: one line, at most 200 characters, all cues."""
+    if "\n" in line or not 1 <= len(line) <= 200:
+        raise ValueError("entry must be a single line of 1-200 characters")
+    for cue in ("2:3", "baking powder", "soda", "rest 10min",
+                "medium-low", "bubbles pop"):
+        if cue not in line:
+            raise ValueError(f"recipe is missing cue: {cue}")
+
+
 def main() -> None:
+    validate(LINE)
     output = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
     parent = os.path.dirname(output)
     if parent:
